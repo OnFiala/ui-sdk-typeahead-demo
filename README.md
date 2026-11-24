@@ -1,4 +1,6 @@
-# UI SDK typeahead demo
+# Czech cities typeahead
+
+[Try the demo](https://onfiala.github.io/ui-sdk-typeahead-demo/)
 
 A small public demo of the [Vercel UI SDK](https://github.com/vercel-labs/ui) beta: one searchable select for 32 Czech cities.
 
@@ -27,7 +29,7 @@ The preview server uses the same base path: [http://127.0.0.1:4173/ui-sdk-typeah
 
 ## Pages preview
 
-Pushes to `cursor/ui-sdk-typeahead-demo-5d62` run [`.github/workflows/gh-pages.yml`](.github/workflows/gh-pages.yml). The workflow builds the site and publishes `dist` to the `gh-pages` branch with [peaceiris/actions-gh-pages](https://github.com/peaceiris/actions-gh-pages). The intended URL is [https://onfiala.github.io/ui-sdk-typeahead-demo/](https://onfiala.github.io/ui-sdk-typeahead-demo/).
+Pushes to `cursor/ui-sdk-typeahead-demo-5d62` run [`.github/workflows/gh-pages.yml`](.github/workflows/gh-pages.yml). The workflow builds the site and publishes `dist` to the `gh-pages` branch with [peaceiris/actions-gh-pages](https://github.com/peaceiris/actions-gh-pages). GitHub Pages serves the [live demo](https://onfiala.github.io/ui-sdk-typeahead-demo/) from that branch.
 
 ## Docs
 
